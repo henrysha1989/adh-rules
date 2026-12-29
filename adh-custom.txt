@@ -1,4 +1,4 @@
-! updated: 2026-12-28 08:01 +0800
+! updated: 2026-12-29 08:00 +0800
 ! ==========================================================
 ! ADH 自定义拦截规则（AdGuard 语法）—— 由 adh_gist_sync.py 自动维护
 ! ==========================================================
@@ -526,6 +526,7 @@
 ||frwm9l-dnsotls-ds.metric.gstatic.com^
 ||fshows-ecs-pro.cn-hangzhou.log.aliyuncs.com^
 ||fxgate.baidu.com^
+||g-api.kwai.com^
 ||g.cn.miaozhen.com^
 ||galileotelemetry.tencent.com^
 ||gateway2-tcp-spam.soulapp.cn^
@@ -736,6 +737,7 @@
 ||oacyxe-dnsotls-ds.metric.gstatic.com^
 ||odf.app-ads-services.com^
 ||odm.app-ads-services.com^
+||ogads-pa.clients6.google.com^
 ||omgid.qq.com^
 ||omgup.xiaojukeji.com^
 ||omgup1.xiaojukeji.com^
