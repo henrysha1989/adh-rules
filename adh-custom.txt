@@ -1,4 +1,4 @@
-! updated: 2026-12-29 08:00 +0800
+! updated: 2026-12-30 08:01 +0800
 ! ==========================================================
 ! ADH 自定义拦截规则（AdGuard 语法）—— 由 adh_gist_sync.py 自动维护
 ! ==========================================================
@@ -315,7 +315,6 @@
 ||ads3-normal-lf.zijieapi.com^
 ||ads3-normal.zijieapi.com^
 ||ads5-normal-lf.zijieapi.com^
-||ads5-normal-lq.zijieapi.com^
 ||ads5-normal-zjg.zijieapi.com^
 ||ads5-normal.zijieapi.com^
 ||adse.ximalaya.com^
@@ -329,7 +328,6 @@
 ||advertise.baicizhan.com^
 ||adx-cfg-u1.ubixioe.com^
 ||adx-data-u1.ubixioe.com^
-||adx.g.doubleclick.net^
 ||aegis.qq.com^
 ||aeventlog.beacon.qq.com^
 ||afd.baidu.com^
@@ -345,8 +343,6 @@
 ||analytics.95516.com^
 ||analytics.adjust.com^
 ||analytics.adjust.io^
-||analytics.adjust.net.in^
-||analytics.adjust.world^
 ||analytics.editcookie.com^
 ||analytics.immersivetranslate.com^
 ||analytics.map.qq.com^
@@ -368,7 +364,6 @@
 ||api.hybrid.xiaomi.com^
 ||api.kwaizt.com^
 ||api.ocpx.ydmob.com^
-||api.share.mob.com^
 ||apikey.map.qq.com^
 ||apm-fe.xiaohongshu.com^
 ||apm-native.xiaohongshu.com^
@@ -404,7 +399,6 @@
 ||bird.cn-hangzhou.log.aliyuncs.com^
 ||bj-td-03-callback.advlion.com^
 ||bj-td-menta-01-callback.advlion.com^
-||bjimp.voiceads.cn^
 ||blackhole.m.jd.com^
 ||bqdlx9-dnsotls-ds.metric.gstatic.com^
 ||bro.flyme.cn^
@@ -418,7 +412,6 @@
 ||c3.gdt.qq.com^
 ||c5mj81yuuo.com^
 ||cactus.jd.com^
-||canvas-cdn.gdt.qq.com^
 ||catfront.dianping.com^
 ||cbjs.baidu.com^
 ||cbsipv4.shuzilm.cn^
@@ -446,8 +439,6 @@
 ||cmyd-10-163.getui.com^
 ||cmyd-10-91.getui.com^
 ||cmyd-10-93.getui.com^
-||cnam4c.cdn-settings.appsflyersdk.com^
-||cnam4c.launches.appsflyersdk.com^
 ||cnlogs.umeng.com^
 ||cnlogs.umengcloud.com^
 ||config-ipv6.jpush.cn^
@@ -461,9 +452,7 @@
 ||crash.xiaohongshu.com^
 ||crashlytics.com^
 ||cross.report.tgp.qq.com^
-||csi.gstatic.com^
 ||d.qchannel03.cn^
-||da.mmarket.com^
 ||dailygn.com^
 ||data-collector.soulapp.cn^
 ||data-sdk-uuid-log.d.meituan.net^
@@ -481,8 +470,6 @@
 ||dm.bytedance.com^
 ||dm.pstatp.com^
 ||dm.toutiao.com^
-||dnconfig.cmpassport.com^
-||dnlog.cmpassport.com^
 ||doki.ren^
 ||dorangesource.alicdn.com^
 ||doubleclick-cn.net^
@@ -575,7 +562,6 @@
 ||image-ad.sm.cn^
 ||images.pinduoduo.com^
 ||img2.360buyimg.com^
-||imp.voiceads.cn^
 ||impdsp.meituan.com^
 ||increase-openapi.soulapp.cn^
 ||info.3g.qq.com^
@@ -583,7 +569,6 @@
 ||ipm.atm.youku.com^
 ||ipv4.gdt.qq.com^
 ||ipv6.shuzilm.cn^
-||ir-sdk.dun.163.com^
 ||iwan-s.video.qq.com^
 ||j1yk5s-dnsotls-ds.metric.gstatic.com^
 ||janapi.jd.com^
@@ -605,7 +590,6 @@
 ||ldhy.click^
 ||lelzbtm2o.com^
 ||lf3-analytics.bytescm.com^
-||lh3.googleadsserving.cn^
 ||libs.baidu.com^
 ||lippi-doc-portal-frontend.cn-hangzhou.log.aliyuncs.com^
 ||lippi-doc-we-collab.cn-zhangjiakou.log.aliyuncs.com^
@@ -635,8 +619,6 @@
 ||log0-misc-lf.amemv.com^
 ||log0-normal-hl.toutiaoapi.com^
 ||log0-normal-lq.toutiaoapi.com^
-||log1.cmpassport.com^
-||log22-normal-alisg.tiktokv.com^
 ||log3-applog-lf.fqnovel.com^
 ||log3-normal-hl.toutiaoapi.com^
 ||log3-normal-lq.toutiaoapi.com^
@@ -702,7 +684,6 @@
 ||mobwsa.ximalaya.com^
 ||modeldownload.taobao.com^
 ||mon.snssdk.com^
-||mon.toutiaocloud.com^
 ||mon.zijieapi.com^
 ||mon0-misc-lf.amemv.com^
 ||mon11-misc-lf.amemv.com^
@@ -710,7 +691,6 @@
 ||mon11-misc-lq.toutiaoapi.com^
 ||monitor.if.qidian.com^
 ||monitor.ipv6-tantanapp.com.master.vip.tantanapp.com^
-||monitor.music.qq.com^
 ||monsetting.toutiao.com^
 ||mpcfg.fancydsp.com^
 ||msch.f.360.cn^
@@ -748,27 +728,22 @@
 ||open.kuaishouzt.com^
 ||open.kwaizt.com^
 ||openadapi.fancydsp.com^
-||optimus-ads.amap.com^
 ||orbit.jd.com^
 ||oss.cdn.aiclk.com^
-||oth.bls.mdt.qq.com^
 ||oth.eve.mdt.qq.com^
 ||oth.str.beacon.qq.com^
 ||oth.str.mdt.qq.com^
 ||otheve.beacon.qq.com^
-||p.l.qq.com^
 ||p1-ad.adkwai.com^
 ||p3-ad-sign.byteimg.com^
 ||p3-ad.adukwai.com^
 ||p4-ad.adkwai.com^
 ||p5-ad.adkwai.com^
 ||p6-ad-sign.byteimg.com^
-||p66-ad.adkwai.com^
 ||p9-ad-sign.byteimg.com^
 ||p9iii6-dnsotls-ds.metric.gstatic.com^
 ||paas-push-api-log.immomo.com^
 ||paas-push-api.immomo.com^
-||pagead2.googlesyndication.com^
 ||pangle.cn^
 ||pangolin-sdk-toutiao-b.com^
 ||pangolin-sdk-toutiao.com^
@@ -790,7 +765,6 @@
 ||pqbjwb-dnsotls-ds.metric.gstatic.com^
 ||pr.nss.netease.com^
 ||proj-xtrace-c7ce1aa822f31b279d6b47e36d65157-cn-hangzhou.cn-hangzhou.log.aliyuncs.com^
-||pubads.g.doubleclick.net^
 ||puds.ucweb.com^
 ||pulse.jpush.cn^
 ||punch.p2p.qq.com^
@@ -817,7 +791,6 @@
 ||report.meeting.tencent.com^
 ||report.radio.cn^
 ||report.tantanapp.com^
-||report.tencentmusic.com^
 ||resolve.umeng.com^
 ||resolver.dingtalk.com^
 ||rhl8r3dkc.com^
@@ -828,7 +801,6 @@
 ||roovza.launches.appsflyersdk.com^
 ||roovza.skadsdk.appsflyersdk.com^
 ||rtb.julang.taobao.com^
-||rtlog22-normal-alisg.tiktokv.com^
 ||rtlog3-applog-hl.amemv.com^
 ||rumt-zh.com^
 ||s-mic-oss.mob.com^
@@ -836,7 +808,6 @@
 ||s.bdstatic.com^
 ||s.jpush.cn^
 ||sa3.tuisong.baidu.com^
-||saveu5-normal-lq.zijieapi.com^
 ||sc-report.tantanapp.com^
 ||schedule-media.immomo.com^
 ||sdk-ab-config-cdn.yunxish.com^
@@ -857,7 +828,6 @@
 ||sdkfp.jd.com^
 ||sdkg.fancyapi.com^
 ||sdklog.zhangyuyidong.cn^
-||sdkquic.e.qq.com^
 ||sdkreport.e.qq.com^
 ||sdktmp.hubcloud.com.cn^
 ||sec.umeng.com^
@@ -885,14 +855,12 @@
 ||splash-online-decision.xiaohongshu.com^
 ||splash.soulapp.cn^
 ||spread.wtzw.com^
-||sq.bls.mdt.qq.com^
 ||ssp.soulapp.cn^
 ||stat.mail.163.com^
 ||stat.meitudata.com^
 ||stat.moji.com^
 ||stat.youpin.mi.com^
 ||stat2.openinstall.io^
-||stat6.y.qq.com^
 ||static-s.iqiyi.com^
 ||static.cloudflareinsights.com^
 ||stats-ipv6.jpush.cn^
@@ -935,7 +903,6 @@
 ||tools.3g.qq.com^
 ||tosv.byted.org^
 ||tr.medproad.com^
-||trace.rtbasia.com^
 ||tracelog-debug.yunxish.com^
 ||track.callget.cn^
 ||track.lc.quark.cn^
@@ -964,7 +931,6 @@
 ||ulogs1.ksapisrv.com^
 ||ulogs2.gifshow.com^
 ||ulogs2.ksapisrv.com^
-||umeng-cn-shenzhen520.cn-shenzhen.log.aliyuncs.com^
 ||umengacs.m.taobao.com^
 ||umengjmacs.m.taobao.com^
 ||umestartup.umetrip.com^
@@ -981,7 +947,6 @@
 ||ut49a5-dnsotls-ds.metric.gstatic.com^
 ||utoken.umeng.com^
 ||uxip.meizu.com^
-||v.miguvideo.com^
 ||v1.cnzz.com^
 ||v1.log.moji.com^
 ||v2.aiclk.com^
@@ -989,7 +954,6 @@
 ||v2.reachmax.cn^
 ||v2mi.gdt.qq.com^
 ||v3.gdt.qq.com^
-||v5-reading-ad.qznovelvod.com^
 ||v96-reading-ad.qznovelvod.com^
 ||vabf7c-dnsotls-ds.metric.gstatic.com^
 ||val.atm.youku.com^
