@@ -1,4 +1,4 @@
-! updated: 2026-12-31 08:00 +0800
+! updated: 2027-01-01 08:00 +0800
 ! ==========================================================
 ! ADH 自定义拦截规则（AdGuard 语法）—— 由 adh_gist_sync.py 自动维护
 ! ==========================================================
@@ -408,6 +408,7 @@
 ||adsmind.gdtimg.com^
 ||adsmind.ugdtimg.com^
 ||adtrack.quark.cn^
+||adtrack.ucweb.com^
 ||adtrack.xiaojukeji.com^
 ||adtracker.medproad.com^
 ||adv.sec.miui.com^
@@ -423,6 +424,7 @@
 ||als.baidu.com^
 ||altjyq1cnno2j.v1d.pkoplink.com^
 ||altjyqomnnong.v1d.pkoplink.com^
+||altjyqrynn6ag.v1d.pkoplink.com^
 ||amap-aos-info-nogw.amap.com^
 ||amdcopen.m.taobao.com^
 ||amdcopen.m.umeng.com^
@@ -507,6 +509,7 @@
 ||c5mj81yuuo.com^
 ||ca.iadsdk.apple.com^
 ||cactus.jd.com^
+||cards-css.iqiyi.com^
 ||catfront.dianping.com^
 ||cbjs.baidu.com^
 ||cbsipv4.shuzilm.cn^
@@ -536,6 +539,7 @@
 ||cmyd-10-162.getui.com^
 ||cmyd-10-163.getui.com^
 ||cmyd-10-91.getui.com^
+||cmyd-10-92.getui.com^
 ||cmyd-10-93.getui.com^
 ||cnlogs.umeng.com^
 ||cnlogs.umengcloud.com^
@@ -599,6 +603,7 @@
 ||emoticon-sns.iqiyi.com^
 ||entry-su1.ubixioe.com^
 ||eqfxwh-dnsotls-ds.metric.gstatic.com^
+||err.taobao.com^
 ||errnewlog.umeng.com^
 ||et.tanx.com^
 ||etl-xlmc-ssl.sandai.net^
@@ -907,6 +912,7 @@
 ||qw9onznfrk5nk.v1d.pkoplink.com^
 ||qw9onzrork5wl.v1d.pkoplink.com^
 ||qw9onztark58l.v1d.pkoplink.com^
+||qw9onztark5xl.v1d.pkoplink.com^
 ||qwjdyojhrs82x.v1d.pkoplink.com^
 ||qzs.gdtimg.com^
 ||r.mail.163.com^
@@ -930,6 +936,7 @@
 ||s.1rtb.net^
 ||s.bdstatic.com^
 ||s.jpush.cn^
+||s65n7jfcsyn2n.v1d.pkoplink.com^
 ||s65n7jkqsynhc.v1d.pkoplink.com^
 ||s65n7jkvsy3cn.v1d.pkoplink.com^
 ||sa3.tuisong.baidu.com^
@@ -1003,6 +1010,7 @@
 ||techain.baidu.com^
 ||telecom.shuzilm.cn^
 ||test-reading-ad.example.com^
+||tf11se79ef11111r9a7129yvdzwjz7bw.v1d.pkoplink.com^
 ||tf11t9fbdf1111119ad1q9ovdztjwd18.v1d.pkoplink.com^
 ||tf11t9v97f11111r5a61mdftdaeefwh8.v1d.pkoplink.com^
 ||tf11t9v97f11111r5a61mdvtdf8ob3xe.v1d.pkoplink.com^
@@ -1044,6 +1052,7 @@
 ||tracking.miui.com^
 ||tsis-ipv6.jpush.cn^
 ||tsis.jpush.cn^
+||tunion-api.m.taobao.com^
 ||tz.sec.xiaomi.com^
 ||uba.huaweicloud.com^
 ||uczlhe-dnsotls-ds.metric.gstatic.com^
@@ -1101,6 +1110,7 @@
 ||vs6.hzct.u3.ucweb.com^
 ||vs7.hzcm.u3.ucweb.com^
 ||vs7.hzct.u3.ucweb.com^
+||vs9.hzcm.u3.ucweb.com^
 ||vuqenkdbunsegnjjnnbqq.jspcdn.cn^
 ||vuqenkdqvneqcmnnbqq.jspcdn.cn^
 ||vuqenkdqvneqmknuqnnbqq.jspcdn.cn^
@@ -1176,6 +1186,7 @@
 ||webn.cc^
 ||wetelemetry.weixin.qq.com^
 ||win.gdt.qq.com^
+||woodpecker.uc.cn^
 ||wrxxqt-dnsotls-ds.metric.gstatic.com^
 ||wtmyac-dnsotls-ds.metric.gstatic.com^
 ||wup.imtt.qq.com^
